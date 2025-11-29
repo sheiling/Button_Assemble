@@ -1,0 +1,17 @@
+# 
+# 3D POSE PARAMETERS: rotation and translation
+# 
+
+# Used representation type:
+f 0
+
+# Rotation angles [deg] or Rodriguez vector:
+r 179.610210993187 357.392271768193 0.0507066264618519
+
+# Translation vector (x y z [m]):
+t -0.00017335290098318 0.000136069178385654 0.071922883394717
+
+# 
+# HALCON Version 12.0 --  Wed Jun 19 17:13:45 2019
+
+# 

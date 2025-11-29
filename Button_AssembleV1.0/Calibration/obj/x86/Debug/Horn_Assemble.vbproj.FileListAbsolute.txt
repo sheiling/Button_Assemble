@@ -1,0 +1,14 @@
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\bin\Debug\Horn_Assemble.exe
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\bin\Debug\Horn_Assemble.pdb
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\bin\Debug\Horn_Assemble.xml
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\bin\Debug\halcondotnet.xml
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\WindowsApplication1.Form2.resources
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\WindowsApplication1.Resources.resources
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.vbproj.GenerateResource.Cache
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.exe
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.xml
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.pdb
+D:\程序\TB016喇叭组装\Horn_Assemble\Calibration\obj\x86\Debug\WindowsApplication1.Form1.resources
+D:\程序\TB016按键组装\Button_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.exe
+D:\程序\TB016按键组装\Button_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.xml
+D:\程序\TB016按键组装\Button_Assemble\Calibration\obj\x86\Debug\Horn_Assemble.pdb
